@@ -1,8 +1,8 @@
 # Avengers: Doomsday
 
-**[Open the live site](https://anant23452.github.io/avengers-doomsday/)** · [Start the story](https://anant23452.github.io/avengers-doomsday/#avengers) · [Explore Battleworld](https://anant23452.github.io/avengers-doomsday/#battleworld)
+**[Open the live site](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/)** · [Start the story](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#avengers) · [Explore Battleworld](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#battleworld)
 
-[![Doctor Doom in white armor on a golden throne](assets/readme/white-doom.jpg)](https://anant23452.github.io/avengers-doomsday/)
+[![Doctor Doom in white armor on a golden throne](assets/readme/white-doom.jpg)](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/)
 
 Three universes are on a collision course. Scroll through eight chapters to follow the Avengers, the Fantastic Four, and the X-Men from their own worlds to Battleworld.
 
@@ -10,11 +10,11 @@ Three universes are on a collision course. Scroll through eight chapters to foll
 
 Select an image to open that chapter on the live site.
 
-| [The Avengers](https://anant23452.github.io/avengers-doomsday/#avengers) | [Fantastic Four](https://anant23452.github.io/avengers-doomsday/#four) |
+| [The Avengers](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#avengers) | [Fantastic Four](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#four) |
 | :---: | :---: |
-| [![Thor](thor.webp)](https://anant23452.github.io/avengers-doomsday/#avengers) | [![The Fantastic Four](fantastic-four.webp)](https://anant23452.github.io/avengers-doomsday/#four) |
-| **[X-Men](https://anant23452.github.io/avengers-doomsday/#xmen)** | **[Doctor Doom](https://anant23452.github.io/avengers-doomsday/#latveria)** |
-| [![Cyclops firing an optic blast](assets/readme/cyclops.jpg)](https://anant23452.github.io/avengers-doomsday/#xmen) | [![Doctor Doom in a green cloak](assets/readme/green-doom.jpg)](https://anant23452.github.io/avengers-doomsday/#latveria) |
+| [![Thor](thor.webp)](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#avengers) | [![The Fantastic Four](fantastic-four.webp)](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#four) |
+| **[X-Men](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#xmen)** | **[Doctor Doom](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#latveria)** |
+| [![Cyclops firing an optic blast](assets/readme/cyclops.jpg)](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#xmen) | [![Doctor Doom in a green cloak](assets/readme/green-doom.jpg)](https://dooms-mzrcyaif2-muddassiraliranas-projects.vercel.app/avengers-doomsday/#latveria) |
 
 ## Things to try
 
