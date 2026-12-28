@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030908">
+<title>Avengers: Doomsday — A fan experience</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles/site.css">
+<script defer src="assets/portraits.js"></script>
+<script defer src="story/cast.js"></script>
+<script defer src="rendering/foundry.js"></script>
+<script defer src="rendering/scene.js"></script>
+<script defer src="audio/impact.js"></script>
+<script defer src="rendering/doom.js"></script>
+<script defer src="rendering/realms.js"></script>
+<script defer src="models/export.js"></script>
+<script defer src="story/journey.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home" aria-label="Avengers Doomsday home">
+    <svg viewBox="0 0 50 54" aria-hidden="true"><path d="M8 39A20 20 0 0 1 25 7M39 12A20 20 0 0 1 13 43" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path fill="currentColor" fill-rule="evenodd" d="M0 52 27 1h10v27l-8-6V11L19 30h10v-5l12 9-12 9v-6H15L7 52zM29 46l8-6v8h-8z"/></svg>
+    <span>Unofficial<br>fan site</span>
+  </a>
+  <nav aria-label="Main"><a href="#home" aria-current="page">Home</a><a href="#avengers">Story</a><button data-cast>Characters</button><a href="#battleworld">Battleworld</a></nav>
+  <button id="motion" aria-pressed="true" aria-label="Motion"><i></i><span>Motion <b>on</b></span></button>
+</header>
+<main>
+ <div id="journey">
+  <div id="screen">
+   <div id="space" aria-hidden="true"><i></i><i></i><i></i></div>
+   <div id="photos" aria-hidden="true">
+    <img src="Dr Droom white clothes pc wallpaper in 4k quality.jpeg" data-turn alt="" fetchpriority="high">
+    <img src="thor.webp" alt="">
+    <img src="fantastic-four.webp" alt="">
+    <img src="jg.jpeg" data-turn alt="">
+    <img src="jpegkpl,'p.jpeg" data-turn alt="">
+    <img src="jpuhheg.jpeg" data-turn alt="">
+    <img src="peg.jpeg" alt="">
+    <img src="jpeg.jpeg" data-turn alt="" fetchpriority="high">
+
+   </div>
+   <div id="planet" hidden aria-hidden="true"></div>
+   <div id="grade"></div><div id="flare"></div>
+   <button id="reveal" aria-pressed="false" aria-label="Reveal green Doctor Doom"><span>Reveal Doom</span></button>
+   <section class="beat intro" aria-label="Doctor Doom">
+    <h1><span>AVENGERS</span>
+     <svg viewBox="0 0 1000 125" role="img" aria-label="Doomsday">
+      <defs>
+       <linearGradient id="metal" x2="0" y2="1">
+        <stop stop-color="#fffbdf"/><stop offset=".28" stop-color="#cec9ad"/><stop offset=".51" stop-color="#f7f4dd"/>
+        <stop offset=".55" stop-color="#b4ae93"/><stop offset=".85" stop-color="#94947e"/><stop offset="1" stop-color="#e6d8ae"/>
+       </linearGradient>
+       <text id="title" x="500" y="111" text-anchor="middle" textLength="985" lengthAdjust="spacingAndGlyphs">DOOMSDAY</text>
+      </defs>
+      <use href="#title" y="4" fill="#373a2f" stroke="#151914" stroke-width="4"/>
+      <use href="#title" fill="url(#metal)" stroke="#fff1c4" stroke-width=".9"/>
+     </svg>
+    </h1>
+    <p>Heroes from three universes on a collision course.</p>
+   </section>
+   <section class="beat chapter storm">
+    <small>Valhalla &nbsp; / &nbsp; Fan interpretation</small><h2>The Avengers</h2>
+    <p>Thor &nbsp;·&nbsp; The golden power of Odin</p><button data-cast="Avengers">Meet the Avengers ↗</button>
+   </section>
+   <section class="beat chapter family">
+    <small>Earth &nbsp; / &nbsp; Fan interpretation</small><h2>Fantastic <span>Four</span></h2>
+    <p>A family faces the unknown.</p><button data-cast="Fantastic Four">Meet the Four ↗</button>
+   </section>
+   <section class="beat chapter mutants">
+    <small>Westchester &nbsp; / &nbsp; Fan interpretation</small><h2>X-Men</h2>
+    <p>Professor X, Magneto, Cyclops, Beast, Nightcrawler, Mystique and Gambit.</p>
+    <button data-cast="X-Men">Meet the X-Men ↗</button>
+   </section>
+   <section class="beat domain">
+    <small>Latveria &nbsp; / &nbsp; Fan interpretation</small>
+    <h2>Doctor<br> Doom</h2>
+    <button id="summon" aria-pressed="false">Summon Doom in 3D</button>
+    <p>Drag Doom to move him, or use the arrow keys when focused.</p>
+    <div class="powers" aria-label="Doom’s powers">
+     <button data-spell="0" aria-pressed="true">Shield</button><button data-spell="1" aria-pressed="false">Rift</button><button data-spell="2" aria-pressed="false">Surge</button>
+    </div>
+    <button id="resetDoom">Reset position</button>
+   </section>
+   <div id="moveDoom" tabindex="0" role="group" aria-label="Move Doctor Doom with arrow keys. Press Enter to cycle powers." inert></div>
+   <section class="beat impact">
+    <small>Fan interpretation</small><h2>Three worlds</h2>
+    <p>One collision course.</p>
+   </section>
+   <section class="beat impact">
+    <small>Fan interpretation of the collision</small><h2>Worlds collide</h2>
+    <p>A single threat reaches across all three.</p>
+   </section>
+   <section class="beat map">
+    <small>Fan map &nbsp; / &nbsp; Locations unconfirmed</small>
+    <h2>Battleworld</h2>
+    <div id="districts" role="group" aria-label="Explore the pins"></div>
+    <div id="residents" aria-live="polite"><h3></h3><div></div></div>
+   </section>
+   <div id="passage" aria-hidden="true"><small></small><span></span></div>
+   <div id="rail" role="navigation" aria-label="Chapters">
+    <a href="#home" aria-label="Doctor Doom"></a><a href="#avengers" aria-label="The Avengers"></a>
+    <a href="#four" aria-label="Fantastic Four"></a><a href="#xmen" aria-label="X-Men"></a>
+    <a href="#latveria" aria-label="Doom’s realm"></a><a href="#convergence" aria-label="Three worlds"></a>
+    <a href="#collision" aria-label="Worlds collide"></a><a href="#battleworld" aria-label="Battleworld map"></a>
+   </div>
+   <div class="base">
+    <div class="count"><span>01</span><i></i><b>08</b></div>
+    <a href="#avengers" id="next">Scroll to explore</a>
+    <button id="sound" aria-pressed="false"><i aria-hidden="true"></i> <span>Sound off</span></button>
+   </div>
+  </div>
+  <div id="stops" aria-hidden="true"><div id="home"></div><div id="avengers"></div><div id="four"></div><div id="xmen"></div><div id="latveria"></div><div id="convergence"></div><div id="collision"></div><div id="battleworld"></div></div>
+ </div>
+</main>
+<footer>
+ <a href="#home">Back to top ↑</a>
+ <p class="downloads">Download 3D concepts &nbsp; <button data-export="Doom">Doom.glb ↓</button> <button data-export="Battleworld">Early island study ↓</button></p>
+ <strong>Unofficial fan site</strong> · No affiliation with Marvel or Disney.
+ <p>Premise from <a href="https://movies.disney.com/avengers-doomsday">Disney</a> · <a href="https://www.marvel.com/movies/avengers-doomsday/">Marvel Studios</a>.
+ The planetary journey and collision are a fan interpretation. Battleworld, all character placements and power demonstrations are imaginative illustrations. <a href="https://d23.com/what-to-know-before-avengers-doomsday-premieres/">D23 identifies Doom as Latveria’s ruler</a>. The map does not establish anyone’s location in the film.</p>
+ <p>Image credits · Project-supplied God Emperor Doom, green Doom (marked SHREY), throne room, mural, airborne figure, Cyclops, Thor, Fantastic Four and Battleworld artwork. Original artists and image origins otherwise unverified. Character stills and posters © Marvel and Disney, linked in Characters. Some portraits come from earlier productions. All rights belong to their respective owners.</p>
+</footer>
+<dialog id="roster" aria-labelledby="rosterTitle">
+ <div class="castHead"><h2 id="rosterTitle">Characters</h2><button id="close" aria-label="Close characters" autofocus>Close ×</button></div>
+ <div class="castBody">
+  <div id="portrait" aria-live="polite" aria-atomic="true">
+   <div class="energy"></div><div id="still"><img alt=""></div>
+   <div class="identity"><small></small><h3></h3><p></p><button id="locate"></button><a target="_blank" rel="noopener"></a></div>
+  </div>
+  <div class="browse">
+   <div class="filters"><input type="search" placeholder="Find actor or role" aria-label="Find actor or role">
+    <select aria-label="Filter characters"><option value="">All groups</option></select></div>
+   <div id="matches" role="status"></div><div id="roles"></div>
+  </div>
+ </div>
+ <p class="note">Announced roles · Select a name to view its casting source.</p>
+</dialog>
+</body></html>
